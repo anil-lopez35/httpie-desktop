@@ -122,3 +122,4 @@ Data lives in your Windows user profile under the HTTPie application data folder
 Httpie Desktop is a product of HTTPie. Windows is a trademark of Microsoft Corporation. All other product names and logos referenced here belong to their respective owners.
 
 <!-- m:2b58e02a0c -->
+
